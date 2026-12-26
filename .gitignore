@@ -1,0 +1,11 @@
+.lake/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.ir.sig
+*.log
+*.ndjson
+*.tar.gz
+__pycache__/

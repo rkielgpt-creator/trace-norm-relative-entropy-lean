@@ -1,0 +1,15 @@
+name = "TraceNormV2Lean"
+version = "0.1.0"
+defaultTargets = ["TraceNormV2Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "69552756cd8a2d2d48763cf7279fd814d6a1224d"
+
+[[lean_lib]]
+name = "TraceNormV2Solution"
+roots = ["TraceNormV2Solution", "TraceNormV2ExplicitProofAux", "BinaryCore", "BinaryCalculus", "BinaryOptimizer", "BinaryConsequences", "BinaryMaxCorrelationCore", "BinaryMaxCorrelation", "BlochCore", "BlochMatrix", "BlochDephasing", "BlochFinite", "BlochUniform", "BlochLimit", "ClassicalCore", "ClassicalFrontier", "ClassicalCone", "ClassicalHessian", "ClassicalLinearTmax", "ClassicalReset", "ClassicalResetSharp", "ClassicalReferenceReset", "CompositionCore", "PottsCore", "PottsBinary", "PottsFrontier", "PottsFinite", "PottsSelection", "PottsActualFlagCore", "PottsCoefficient", "PottsOptimizers", "PottsConsequences", "PottsZeroFrontier", "PottsActualFlagChannel", "QuantumSpectral", "QuantumChannel", "QuantumAncilla", "QuantumResolventScalar", "QuantumResolvent", "QuantumEntropyResolvent", "QuantumBKM", "QuantumBKMLiteral", "QuantumPowers", "QuantumHilbertSchmidt", "QuantumStripGeometry", "QuantumStripMean", "QuantumStripDerivative", "QuantumRecoveryMap", "QuantumRecoveryAnalytic", "QuantumRecoveryTheorem", "UniversalBinaryEnvelope", "QuantumEnvelope", "QuantumBinarySharp", "QuantumBKMExpansion", "QuantumTangent", "QuantumTangentCoefficient", "QuantumUnitalScalar", "QuantumUnitalGeometry", "QuantumUnitalCoefficient", "QuantumUnitalTangent", "QuantumPauli", "QuantumBlochPhysical", "QuantumBlochBKM", "QuantumRecoveryCP", "QuantumBlochEntanglementBreaking", "QuantumChoiCore", "QuantumChoi", "QuantumComposition", "TensorDirection", "QuantumTensorMatrix", "QuantumTensorBridge", "QuantumTensorHeterogeneous"]
+
+[[lean_lib]]
+name = "TraceNormV2Challenge"
